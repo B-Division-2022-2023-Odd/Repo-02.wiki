@@ -14,6 +14,19 @@
 
 
 
-
 1.Battery
-A battery is a device that stores chemical energy and converts it to electrical energy. The battery in this macine actuates the opening of its mouth and facilitates the acceptance of coin. the battery is of AC type. It will be a good quality and long warranty battery 
+
+A battery is a device that stores chemical energy and converts it to electrical energy. The battery in this macine actuates the opening of its mouth and facilitates the acceptance of coin. the battery is of AC type. the use of battery makes this machine more easy to use and more interesting too. 
+
+![battery](https://user-images.githubusercontent.com/119522470/207080150-c4cbe497-6447-4bd1-bb97-85ad4da50a8a.jpg)
+
+
+2.Motor
+
+A motor is a mechanism which contains certain machine parts and electrical supply which helps in facilitating the opening and insertion of coins. The motor plays an important role in the making of an automatic piggy bank .
+
+![motor](https://user-images.githubusercontent.com/119522470/207080941-a04de335-af6d-4f4a-881f-401b3ffa8c4f.jpg)
+
+
+
+
