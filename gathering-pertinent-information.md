@@ -2,7 +2,8 @@
 |-----|-----------|---------|-----|----|
 |1|Mann|battery|the battery is used to store and produce electrical current when required|https://www.science.org.au/curious/technology-future/batteries|
 |2|Mann|motor| the motor in question is used to operate the intake of coins|https://youtu.be/SF8ApaVzTSE|
-
+|3|vineet|gears|gears are used in opening and closing of the coin intake lid|
+https://youtu.be/uaC3WMHyLcA|
 
 
 
