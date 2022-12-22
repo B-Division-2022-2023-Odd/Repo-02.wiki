@@ -8,15 +8,15 @@
 TEAM 2 | Functions from User Perspective | functions from designer perspective|
 1 | Accept the coins | Sense the coin |   | 
 2 | locking and unlocking| manual locking |
-3 | Security | automatic safety function |   | 
+3 | Security | locking system |   | 
 4 | automatically accepting | acceptance of coin |   |   
 5 | rectangular shape | moving hand |   |   
 6 | Keeping track of coins entered | counting coins |   |  
 7 | handy to use | dispensing coins |   |  
-8 | target age group 5 - 17 years | locking system |   |   
-9 | opening of piggy bank when full | \Indicate when storage is full |   |  
+8 | target age group 5 - 17 years | display number of coins |   |   
+9 | opening of piggy bank when full | Indicate when storage is full |   |  
 10 |   | unlocking system |   | 
-11 |   | Display number of coins |     
+11 |   |   |     
 12 |   |   |   |   |   |   |   |   |  
 13 |   |   |   |   |   |   |   |   |  
 14 |   |   |   |   |   |   |   |   |  
