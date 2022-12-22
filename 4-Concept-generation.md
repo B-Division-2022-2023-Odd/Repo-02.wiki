@@ -27,8 +27,8 @@ TEAM 2 | Functions from User Perspective | functions from designer perspective|
 |------------|--------------|---------|---------|---------|--------|
 | 1 | Security | PIN![image](https://user-images.githubusercontent.com/120366676/209055307-e2e6fae0-6f24-40dc-a233-907ecad21b1f.png)|password![image](https://user-images.githubusercontent.com/120366676/209057550-069954cf-d654-4d43-af27-055aea4fe54e.png)||Lock and key![image](https://user-images.githubusercontent.com/120366676/209057168-5858ffb0-ca0b-426c-8020-ce069b139f67.png)|
 | 2 | Display| LCD![image](https://user-images.githubusercontent.com/120366676/209059098-514f04b8-270c-426e-9df9-d03edea9b3a7.png) | LED![image](https://user-images.githubusercontent.com/120366676/209059243-be131238-36af-4eb9-bb90-7f83ab6b987a.png) |   |  
-| 3 | Store the coins | Box |   |   |  
-| 4 | Movement of  hand | DC motor | Gear motors | gears |  
+| 3 | Store the coins | Box![image](https://user-images.githubusercontent.com/120366676/209059413-922157b6-02a2-48e0-b8a3-2cbeb540912e.png)|   |   |  
+| 4 | Movement of  hand | DC motor![image](https://user-images.githubusercontent.com/120366676/209059572-204d2169-0d12-45f7-9f5c-a4dd9d0d7a76.png)| Gear motors![image](https://user-images.githubusercontent.com/120366676/209059678-9516d7f5-d61f-4c83-aa68-95860ef9d574.png) | gears![image](https://user-images.githubusercontent.com/120366676/209059747-195178bc-1c7a-4f94-948f-14fc20523591.png) | 
 | 5 | Acceptance of coins | Roller | Conveyor belt | Disk  |  
 | 6 | Sense the coin | IR Sensor | Touch Sensor |   |  
 | 7 | Indication | LED | Buzzer | Speaker  |  
