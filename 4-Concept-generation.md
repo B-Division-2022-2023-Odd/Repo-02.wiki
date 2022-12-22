@@ -7,7 +7,7 @@
 |---------- | - | - |
 TEAM 2 | Functions from User Perspective | functions from designer perspective|
 1 | Accept the coins | Sense the coin |   | 
-2 | 
+2 | locking and unlocking| manual locking |
 3 | Security | automatic safety function |   | 
 4 | automatically accepting | acceptance of coin |   |   
 5 | rectangular shape | moving hand |   |   
