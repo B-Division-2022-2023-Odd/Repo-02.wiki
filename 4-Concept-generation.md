@@ -25,7 +25,7 @@ TEAM 2 | Functions from User Perspective | functions from designer perspective|
 
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4|
 |------------|--------------|---------|---------|---------|--------|
-| 1 | Security | PIN![image](https://user-images.githubusercontent.com/120366676/209055307-e2e6fae0-6f24-40dc-a233-907ecad21b1f.png)|password![image](https://user-images.githubusercontent.com/120366676/209057550-069954cf-d654-4d43-af27-055aea4fe54e.png)||Lock and key![image](https://user-images.githubusercontent.com/120366676/209057168-5858ffb0-ca0b-426c-8020-ce069b139f67.png)|
+| 1 | Security | PIN![image](https://user-images.githubusercontent.com/120366676/209055307-e2e6fae0-6f24-40dc-a233-907ecad21b1f.png)||password![image](https://user-images.githubusercontent.com/120366676/209057550-069954cf-d654-4d43-af27-055aea4fe54e.png)||Lock and key![image](https://user-images.githubusercontent.com/120366676/209057168-5858ffb0-ca0b-426c-8020-ce069b139f67.png)|
 | 2 | Display | LCD | LED |   |  
 | 3 | Store the coins | Box |   |   |  
 | 4 | Movement of  hand | DC motor | Gear motors | gears |  
