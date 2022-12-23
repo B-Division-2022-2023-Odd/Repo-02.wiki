@@ -1,0 +1,1 @@
+![](https://image.slidesharecdn.com/powerpointpresentationon-onthegrasshopperandthecricket-151114034209-lva1-app6891/95/powerpoint-presentation-on-on-the-grasshopper-and-the-cricket-1-638.jpg?cb=1447473525)
