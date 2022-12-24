@@ -1,1 +1,1 @@
-![](https://image.slidesharecdn.com/summitkeynotev5-150624155123-lva1-app6891/95/welcome-presentation-transversal-client-and-partner-summit-2015-8-1024.jpg?cb=1435161205)
+.
