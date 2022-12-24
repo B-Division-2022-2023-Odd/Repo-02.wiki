@@ -35,6 +35,7 @@ TEAM 2 | Functions from User Perspective | functions from designer perspective|
 | 8 | Dispense the coin | Belts![image](https://user-images.githubusercontent.com/120366676/209061826-574e4196-27d1-410b-925d-5e11a00696b9.png) | |Roller![image](https://user-images.githubusercontent.com/120366676/209061710-a0cdc3cc-a251-47fb-bebf-3d0c8ba88a36.png) | disk ![image](https://user-images.githubusercontent.com/120366676/209060612-c935413f-14b5-446e-83b2-4d221ebc1f7e.png) |  | 
     
 
+FLOWCHART
 
 ![FLOWCHART](https://user-images.githubusercontent.com/119522470/209444693-4ee76aa1-ec16-4a2b-9a89-8c5f1759fbea.png)
 
