@@ -36,4 +36,24 @@ TEAM 2 | Functions from User Perspective | functions from designer perspective|
     
 
 
-![shindi](https://user-images.githubusercontent.com/119522133/209047024-5e4347bb-b8c0-43a6-9ed0-bd377a1af82f.jpg)
+![FLOWCHART](https://user-images.githubusercontent.com/119522470/209444693-4ee76aa1-ec16-4a2b-9a89-8c5f1759fbea.png)
+
+
+4. GENERATED DESIGNS
+
+4.1
+
+![IMG_20221224_134458 (1)](https://user-images.githubusercontent.com/119522470/209443117-49eab8f0-da9a-483a-b012-e57d8e4a809d.jpg)
+
+4.2
+
+![vineet MODEL](https://user-images.githubusercontent.com/119522470/209444015-24d78456-cbea-455b-a2ea-9c335de01014.jpg)
+
+4.3
+
+![mann MODEL](https://user-images.githubusercontent.com/119522470/209444022-80cb6cce-4ce3-4c3a-bf05-537cc4f0b3a7.jpg)
+
+4.4
+
+
+
