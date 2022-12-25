@@ -60,4 +60,9 @@ Mann Vikamshi
 4.4
 
 
+![SHUBAL MODEL](https://user-images.githubusercontent.com/119522470/209461083-0ce0300c-8966-4f9a-94c9-7406808ccd87.jpg)
+
+
+
+
 
