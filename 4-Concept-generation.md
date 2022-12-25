@@ -43,14 +43,17 @@ FLOWCHART
 4. GENERATED DESIGNS
 
 4.1
+Abhinav Hegde
 
 ![IMG_20221224_134458 (1)](https://user-images.githubusercontent.com/119522470/209443117-49eab8f0-da9a-483a-b012-e57d8e4a809d.jpg)
 
 4.2
+Vineet H Nayak
 
 ![vineet MODEL](https://user-images.githubusercontent.com/119522470/209444015-24d78456-cbea-455b-a2ea-9c335de01014.jpg)
 
 4.3
+Mann Vikamshi
 
 ![mann MODEL](https://user-images.githubusercontent.com/119522470/209444022-80cb6cce-4ce3-4c3a-bf05-537cc4f0b3a7.jpg)
 
