@@ -22,7 +22,7 @@ TEAM 2 | Functions from User Perspective | functions from designer perspective|
 14 |   |   |   |   |   |   |   |   |  
 
 
-function tree
+Function tree
 
 ![FLOWCHART](https://user-images.githubusercontent.com/119522470/209444693-4ee76aa1-ec16-4a2b-9a89-8c5f1759fbea.png)
 
