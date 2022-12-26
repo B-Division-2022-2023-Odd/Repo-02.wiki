@@ -10,7 +10,7 @@ TEAM 2 | Functions from User Perspective | functions from designer perspective|
 2 | | locking system |
 3 | | unlocking system |   | 
 4 | | acceptance of coin |   |   
-5 | | moving hand |   |   
+5 | | moving of devil |   |   
 6 | | counting coins |   |  
 7 | | dispensing coins |   |  
 8 | | display number of coins |   |   
