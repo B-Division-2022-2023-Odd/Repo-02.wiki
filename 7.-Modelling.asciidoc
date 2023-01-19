@@ -1,6 +1,7 @@
 >HOUSING UNIT
 
 >MECHANISM
+![PISTON](https://user-images.githubusercontent.com/120366676/213356951-798888f4-0112-4a9e-ad31-b1458511f818.png)
 
 >MOTION UNIT
 
