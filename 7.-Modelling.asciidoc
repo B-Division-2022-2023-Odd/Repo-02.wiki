@@ -5,6 +5,9 @@
 ![PISTON](https://user-images.githubusercontent.com/120366676/213356951-798888f4-0112-4a9e-ad31-b1458511f818.png)
 
 
+![github1](https://user-images.githubusercontent.com/119522470/215408547-902388b6-5027-4808-af2d-2e264e4e37ff.png)
+
+
 >MOTION UNIT
 
 >CIRCUIT DIAGRAM
@@ -35,11 +38,11 @@
 
 >BILL OF MATERIALS
 
-|Sl No.|Part name|Material used|Description|Quantity required|
+|Sl No.|Part name|Material used|Description|Quantity required |
 |------|---------|-------------|-----------|------------------|
 |1.    |         |             |           |                  |
 |2.    |         |             |           |                  |
-|3.    |         |
+|3.    |         |             |           |                  |
 |      |         |             |           |                  |
 |      |         |             |           |                  |
 |      |         |             |           |                  |
