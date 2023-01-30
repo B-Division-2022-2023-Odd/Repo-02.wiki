@@ -31,20 +31,3 @@
 ![Screenshot (1)](https://user-images.githubusercontent.com/119522470/214516164-bcf386da-fee8-4987-b5ef-97a437c744fd.png)
 
 
-
-
->BILL OF MATERIALS
-
-|Sl No.|Part name|Material used|Description|Quantity required |
-|-------------|----------------|-----------------------|-------------------|----------------------|
-|1.    |         |             |           |                  |
-|2.    |         |             |           |                  |
-|3.    |         |             |           |                  |
-|4.    |         |             |           |                  |
-|5.    |         |             |           |                  |
-|6.    |         |             |           |                  |
-|7.    |         |             |           |                  |   
-|8.    |         |             |           |                  |
-|9.    |         |             |           |                  |
-|10.   |         |             |           |                  | 
-|11.   |         |             |           |                  |
