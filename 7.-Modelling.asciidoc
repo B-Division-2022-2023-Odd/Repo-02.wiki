@@ -1,13 +1,13 @@
->HOUSING UNIT
+##HOUSING UNIT
 
->MECHANISM
+##MECHANISM
 
 ![PISTON](https://user-images.githubusercontent.com/120366676/213356951-798888f4-0112-4a9e-ad31-b1458511f818.png)
 
 
->MOTION UNIT
+##MOTION UNIT
 
->CIRCUIT DIAGRAM
+##CIRCUIT DIAGRAM
 
 
 ![IMAGE](https://user-images.githubusercontent.com/119522923/213354753-56b96ac5-33ae-4a0a-94ce-3df30f9620c8.png)
@@ -24,7 +24,7 @@
 
 ![Stunning Vihelmo](https://user-images.githubusercontent.com/119522923/213354414-1d3aab8b-8dc9-4c16-afed-c45ba50de6db.png)
 
->FLOWCHART
+##FLOWCHART
 
 
 
