@@ -61,7 +61,7 @@ Mann Vikamshi
 ![mann MODEL](https://user-images.githubusercontent.com/119522470/209444022-80cb6cce-4ce3-4c3a-bf05-537cc4f0b3a7.jpg)
 
 4.4
-
+Shubal Fernandes
 
 ![SHUBAL MODEL](https://user-images.githubusercontent.com/119522470/209461083-0ce0300c-8966-4f9a-94c9-7406808ccd87.jpg)
 
